@@ -1,0 +1,31 @@
+body {
+    background-color: white;
+}
+
+.head{
+    display: block;
+}
+
+.box1 {
+    background-color: greenyellow;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 50px;
+    width: 500px;
+}
+
+.box2 {
+    height: 200px;
+    width:300px;
+}
+
+.box3 {
+    height: 200px;
+    width: 300px;
+}
+
+.box4 {
+    height: 200px;
+    width: 300px;
+}

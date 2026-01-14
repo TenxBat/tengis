@@ -1,0 +1,36 @@
+body {
+    background-color: white;
+}
+
+.head{
+    color: white;
+    display: flex;
+    gap: 50px;
+    font-size: medium;
+    color: blue;
+}
+
+
+.box1 {
+    height: 50px;
+    width: 500px;
+    background-color: lightgreen;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.box2 {
+    width: 300px;
+    height: 200px;
+}
+
+.box3 {
+    width: 300px;
+    height: 200px;
+}
+
+
+.box4 {
+    width: 300px;
+    height: 200px;
+}

@@ -1,0 +1,97 @@
+body {
+	background: #ccc;
+    height: auto;
+}
+
+.cloud {
+	width: 350px; height: 120px;
+	
+	background: #f2f9fe;
+	background: linear-gradient(top, #f2f9fe 5%, #d6f0fd 100%);
+	background: -webkit-linear-gradient(top, #f2f9fe 5%, #d6f0fd 100%);
+	background: -moz-linear-gradient(top, #f2f9fe 5%, #d6f0fd 100%);
+	background: -ms-linear-gradient(top, #f2f9fe 5%, #d6f0fd 100%);
+	background: -o-linear-gradient(top, #f2f9fe 5%, #d6f0fd 100%);
+	
+	border-radius: 100px;
+	-webkit-border-radius: 100px;
+	-moz-border-radius: 100px;
+	
+	position: relative;
+	margin: 120px auto 20px;
+
+
+    animation-name: clouds;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+
+.cloud:after, .cloud:before {
+	content: '';
+	position: absolute;
+	background: #f2f9fe;
+	z-index: -1
+}
+
+.cloud:after {
+	width: 100px; height: 100px;
+	top: -50px; left: 50px;
+	
+	border-radius: 100px;
+	-webkit-border-radius: 100px;
+	-moz-border-radius: 100px;
+}
+
+.cloud:before {
+	width: 180px; height: 180px;
+	top: -90px; right: 50px;
+	border-radius: 200px;
+	-webkit-border-radius: 200px;
+	-moz-border-radius: 200px;
+}
+
+.sun {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border-radius: 100%;
+    display: flex;
+    position:absolute;
+    left: 500px;
+    top: 500px;
+    animation-name: sun;
+    animation-duration: 3s;
+    animation-iteration-count:infinite;
+    animation-direction: alternate;
+
+}
+@keyframes sun {    
+    0% {left: 500px; bottom: -100px;}
+    100% {left: 500px; top:0px;}
+}
+
+.uul {
+    height: 300px;
+    width: 300px;
+    background-color: rgb(58, 58, 100);
+    transform: rotate(45deg);
+    position: absolute;
+    left: 500px;
+    top: 600px;
+}
+.uul2 {
+    height: 400px;
+    width: 400px;
+    background-color: rgb(58, 58, 100);
+    transform: rotate(45deg);
+    position: absolute;
+    top: 600px;
+    left: 800px;
+}
+@keyframes clouds {
+    0% { right: 0px; top: 200px;}
+    50% {right: 700px; top: 200px;}
+    100% { right:-1000px; top: 200px;}
+}

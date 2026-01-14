@@ -1,0 +1,31 @@
+body {
+	background-color: aqua;
+	height: 100vh;
+	display: flex;
+	justify-content: center	;
+	align-items: center;
+}
+
+.box {
+	width: 150px;
+	height: 30px;
+	background-color: black;
+	border-radius: 30px;
+	margin: 10px;
+	transition-duration: 0.5s;
+}
+
+.back:hover .box:nth-child(1){
+	transform: translateY(55px); rotate: 45deg;
+	background-color: pink;
+
+}
+
+.back:hover .box:nth-child(2){
+	opacity: 0; 
+}
+
+.back:hover .box:nth-child(3) {
+	transform: translateY(-55px); rotate: -45deg;
+	background-color: blue;
+}
